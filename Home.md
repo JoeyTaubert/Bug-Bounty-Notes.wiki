@@ -7,4 +7,4 @@ He started off the video by installing a Kali Linux VM. I used VMWare Workstatio
 
 
 ## Navigation
-nmap 
+[nmap](https://github.com/JoeyTaubert/Bug-Bounty-Notes/wiki/nmap) 
